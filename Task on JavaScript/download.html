@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Section</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="download-box1" id="box1">
+        <h2>Download the file</h2>
+
+        <button class="download-button" download id="button1">
+            Download ⬇
+        </button>
+    </div>
+
+
+    <div class="download-box2" id="box2">
+        <h2> some text is will be displayed here </h2>
+        <button class="download-button2" id="button2">Explore More⬇</button>
+    </div>
+
+    <!-- <script>
+        document.getElementById("box2").style.display = "none";
+
+        // function changeText(btn) {
+        //     setTimeout(()=>{
+        //     const mainbox=document.querySelector(".download-box1");
+        //     btn.innerText = "Downloaded";
+        //     btn.disabled=true;
+        //     mainbox.classList.add('green')
+
+        //     let box2=document.getElementById("box2");
+        //     box2.style.display="none";
+
+
+        //     document.getElementById("box1").style.display = "none";
+        //     document.getElementById("box2").style.display = "block";
+        // },2000);   
+        // }
+        document.getElementById("box2").style.display = "none";
+
+        function changeText(btn) {
+
+            // Change text after 2 seconds
+            setTimeout(() => {
+                btn.innerText = "Downloaded";
+                btn.disabled = true;
+
+                document.getElementById("box1").style.display = "none";
+                document.getElementById("box2").style.display = "block";
+
+            }, 6000);
+        }
+
+    </script> -->
+
+
+    <!-- 
+    // setTimeout(()=>{
+    //     btn.innerText = "Downloaded";
+    //     btn.disabled=true;
+    //     btn.style.backgroundColor = "gray";
+
+    //     let box = btn.closest(".download-box");
+    //     box.classList.add("active");
+
+    // },2000);
+ -->
+
+    <script>
+        const button1 = document.getElementById("button1");
+        const box1 = document.getElementById("box1");
+        const box2 = document.getElementById("box2");
+        // Initially hide box2
+        box2.style.display = "none";
+        button1.addEventListener("click", () => {
+            const link = document.createElement("a");
+            link.href = "images/bluboff.jpg";
+            link.download = "bluboff.jpg"; // optional custom name
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            box1.style.display = "none";
+            box2.style.display = "block";
+        })
+    </script>
+
+
+</body>
+
+</html>

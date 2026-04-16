@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>The for Loop</h2>
+
+<p id="demo"></p>
+
+<script>
+const cars = ["BMW", "Volvo", "Saab", "Ford"];
+let text="";
+
+for(let i=0;i<cars.length;i++){
+    text+=cars[i] + "<br>";
+}
+
+document.getElementById("demo").innerHTML = text;
+</script>
+
+<p id="demo1"></p>
+<script>
+    let i=5;
+    let text1="";
+    while(i<10){
+        text1+=i + "<br>";
+        i++;
+    }
+    document.getElementById("demo1")
+    .innerHTML=text1;
+</script>
+
+<!--do while loop-->
+<p id="demo2"></p>
+<script>
+    let j=1;
+    let text2="";
+    do{
+        text2 += j + "<br>";
+        j++;
+    }
+    while(j<5);
+    document.getElementById("demo2").innerHTML=text2;
+</script>
+
+</body>
+</html>

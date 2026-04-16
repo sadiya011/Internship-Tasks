@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function myfunction(){
+        document.getElementById('demo').innerHTML='hello world';
+        }
+    </script>
+
+</head>
+<body>
+    <h2>demo javascript in head</h2>
+    <p id="demo">javascript can change html content</p>
+    <button type="button" onclick="myfunction()">click me !!</button>
+
+
+
+<h2>Demo External JavaScript</h2>
+
+<p id="demo1">A Paragraph.</p>
+
+<button type="button" onclick="myFunction()">Try it</button>
+
+
+<script src="myScript.js"></script>
+
+
+<!-- --------------Inner.HTML Example-------------------  -->
+<h1>innerHTML Example  </h1>
+<p id="demo2"></p>
+<script>
+    document.getElementById("demo2").innerHTML = 
+    "<h3>Hello JavaScript!</h3>";
+</script>
+
+<h5>innerText Example</h5>
+<p id="demo3"></p>
+<script>
+
+    // <p id="demo3"></p>
+    document.getElementById("demo3").innerText="this is an innerText example";
+</script>
+
+<!-- variable defining in js  -->
+ <p id="demo4"></p>
+ <script>
+    let x=3;
+    let y=2;
+    let z=x+y;
+    document.getElementById("demo4").innerText="the value of z is "+z;
+    console.log(z);
+ </script>
+
+ <p id="demo5"></p>
+    <script>
+        let a=4;
+        const name='john';
+
+        document.getElementById("demo5").innerHTML="the age of "+name+" is "+a;
+    </script>
+
+
+ <p id="demo6"></p>
+ <script>
+    let c=10;
+     c=16;
+    document.getElementById("demo6").innerText="the value of a is "+c;
+ </script>
+
+
+ <p id="demo7"></p>
+ <script>
+    const v=10;
+     v=16;
+    document.getElementById("demo7").innerText="the const value of a is "+v;
+ </script>
+
+</body>
+</html>

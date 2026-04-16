@@ -1,0 +1,65 @@
+<!-- opeators -->
+<p id="sum">Sum: </p>
+<p id="sub">Subtraction: </p>
+<p id="mul">Multiplication: </p>
+<p id="div">Division: </p>
+
+<script>
+    let a = 2;
+    let b = 3;
+    let sum = a + b;
+    let sub = a - b;
+    let mul = a * b;
+    let div = a / b;
+
+    document.getElementById("sum").innerHTML = "Sum: " + sum;
+    document.getElementById("sub").innerHTML = "Subtraction: " + sub;
+    document.getElementById("mul").innerHTML = "Multiplication: " + mul;
+    document.getElementById("div").innerHTML = "Division: " + div;
+</script>
+
+<!-- Addinf two strings  -->
+ <p id="str">String: </p>
+ <script>
+    let str1 = "Hello, ";
+    str1 += "world!";
+
+    document.getElementById("str").innerHTML=str1;
+    
+ </script>
+
+<!--Assignment operators -->
+<!-- <h3>Assignment Operators </h3> -->
+<p id="assign">Assignment: </p>
+<script>
+    let x = 5;
+    x += 3; // x = x + 3
+
+    document.getElementById("assign").innerHTML = "Assignment: " + x;
+</script>
+
+<!----String operators----->
+<p id="string">String: </p>
+<script>
+    let u = 5+5;
+    let y="4"+0;
+    let z="Hello, "+7 ;
+    document.getElementById("string").innerHTML=u + "<br>"+ y + "<br>" + z;
+
+</script>
+
+<!------------comparison operators ----------->
+<p id="com">Comparison: </p>
+<script>
+    let p=5;
+    let q=10;
+    let greater=p>q;
+    let smaller=p<q;
+    let equal=p==q;
+    let notEqual=p!=q;
+    let greaterEqual=p>=q;
+    let smallerEqual=p<=q;
+
+    document.getElementById("com").innerHTML = "Greater: " + greater + "<br>Smaller: " + smaller + "<br>Equal: " + equal + "<br>Not Equal: " + notEqual + "<br>Greater or Equal: " + greaterEqual + "<br>Smaller or Equal: " + smallerEqual;
+</script>
+

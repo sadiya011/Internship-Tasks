@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Increament and Decreament button</h3>
+    <button style="padding: 30px 50px; font-size: 40px; border: none;" onclick="decrease()">-</button>
+    <!-- <p id="count">0</p> -->
+     <span id="count" style="padding: 40px 80px; font-size: 40px; border:none">0</span>
+    <button style="padding: 30px 50px; font-size: 40px; border: none;" onclick="increase()">+</button>
+
+    
+<script>
+
+    let value = 0;
+    function decrease(){
+        value--;
+        document.getElementById("count").innerHTML=value;
+    }
+
+    function increase(){
+        value++;
+        document.getElementById("count").innerHTML=value;
+        document.getElementById("decrese");
+        btn.style.fontSize="30px";
+        btn.style.padding="10px";
+
+    }
+    </script>
+</body>
+</html>

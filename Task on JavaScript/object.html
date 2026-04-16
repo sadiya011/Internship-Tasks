@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+        const car={
+            name: "BMW",
+            model: "X5",
+            year: 2020,
+            color: "black"
+        };
+        document.getElementById("demo").innerHTML = "The car name is  " + car.name + ",<br> model is " + car.model + ", <br>year is " + car.year + " <br> and color is " + car.color;
+    </script>
+
+    <p id="demo2"></p>
+    <script>
+        const person={
+            firstname:"jhon",
+            lastname:"doe",
+            age: 30,
+        };
+        console.log(person.firstname)
+        console.log(person["lastname"]="smith");
+
+        document.getElementById("demo2").innerHTML = "The person's name is " + person.firstname + " " + person.lastname + " and age is " + person.age;
+    </script>
+
+    
+<p id="demo4"></p>
+
+<script>
+const persons = { //object
+  firstName: "John",
+  lastName: "Doe",
+  age: 50,
+  fullName: function() { //function inside object
+    return this.firstName + " " + this.lastName;
+  }
+};
+
+document.getElementById("demo4").innerHTML = person.fullName();
+</script>
+
+
+<p id="demo5">  </p>
+<script>
+    const pp={
+        Fname:"jhon",
+        Lname:"doe",
+        age:30,
+        getId: function(){
+            return this.Fname + " " + this.Lname;
+        }
+    };
+    let number=pp.getId();
+    document.getElementById("demo5").innerHTML="The name is "+pp.getId() + " and age is " + pp.age;
+</script>
+
+<h1>object constructor </h1>
+<script>
+    
+function person(first,last,age,eye){
+    this.firstName=first;
+    this.lastName=last;
+    this.age=age;
+    this.eyeColor=eye;
+}
+
+const myfather=new person("jhon","doe",50,"blue");
+document.getElementById("demo6").innerHTML="My father is"+myfather.age+".";
+const mymother=new person("jane","doe",45,"green");
+document.getElementById("demo7").innerHTML="My mother is"+mymother.age+".";
+    </script>
+</body>
+</html>

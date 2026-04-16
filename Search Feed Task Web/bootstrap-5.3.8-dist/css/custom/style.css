@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #d9cbb8;
+  display: flex;
+  justify-content: center;
+  padding-top: 80px;
+  /* align-items: center; */
+  height: 100vh;
+}
+
+.container {
+  width: 400px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  background: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  border: 2px solid #d8a15d;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+#searchBtn {
+  background: #c27b2a;
+  color: white;
+}
+
+#clearBtn {
+  background: transparent;
+  font-size: 16px;
+}
+
+.results {
+  background: #eee;
+  margin-top: 10px;
+  border-radius: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.result-item {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.result-item:hover {
+  background: #ddd;
+}
+
+.note {
+  margin-top: 15px;
+  font-size: 14px;
+}

@@ -1,0 +1,269 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e6f2f1;
+}
+
+/* MAIN MODAL */
+.discount-modal {
+  position: relative;
+  max-width: 1100px;
+  margin: 60px auto;
+  background: #f0fffe;
+  padding: 50px;
+  border-radius: 10px;
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* INNER FLEX LAYOUT */
+.modal-inner {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+/* LEFT SIDE */
+.modal-left {
+  position: relative;
+  width: 40%;
+  min-height: 300px;
+}
+
+/* Background Shape */
+.bg-shape {
+  position: absolute;
+  width: 419px;
+  height: 400px;
+  top:-50px;
+  left: -50px;
+}
+
+/* Circle Logo */
+.circle-logo {
+  position: absolute;
+  width: 550.5px;
+  left: 170.25px;
+  top: 50.75px;
+  height: 200.5px;
+  z-index: 2;
+}
+
+/* Small Dotted Box */
+.dots-img {
+  position: absolute;
+  width: 80px;
+  left: 98.58px;
+  top: 100px;
+  height: 80px;
+  
+}
+
+/* RIGHT SIDE */
+.modal-right {
+  width: 60%;
+}
+
+.modal-right h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.modal-right p {
+  color: #2d4b4b;
+  margin-bottom: 25px;
+}
+
+/* BUTTONS */
+.btn-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.btn-light {
+  padding: 10px 18px;
+  border: 1px solid #2d4b4b;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.btn-dark {
+  padding: 10px 18px;
+  background: #0f2d2d;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.report {
+  font-size: 13px;
+  color: #3a5a5a;
+}
+/* ================= RESPONSIVE - ADD AT BOTTOM ================= */
+
+/* ── TABLET (max 1024px) ── */
+@media (max-width: 1024px) {
+
+    .discount-modal {
+        margin: 30px auto;
+        padding: 30px;
+    }
+
+    .modal-left {
+        width: 100%;
+        min-height: 250px;
+    }
+
+    .bg-shape {
+        width: 300px;
+        height: 290px;
+        top: -30px;
+        left: -30px;
+    }
+
+    .circle-logo {
+        width: 380px;
+        height: 150px;
+        left: 120px;
+        top: 40px;
+    }
+
+    .dots-img {
+        width: 60px;
+        height: 60px;
+        left: 70px;
+        top: 80px;
+    }
+
+    .modal-right {
+        width: 100%;
+    }
+}
+
+/* ── MOBILE (max 768px) ── */
+@media (max-width: 768px) {
+
+    .discount-modal {
+        margin: 20px auto;
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    .modal-inner {
+        flex-direction: column;  /* stack left and right vertically */
+        gap: 20px;
+    }
+
+    .modal-left {
+        width: 100%;
+        min-height: 200px;
+    }
+
+    .bg-shape {
+        width: 220px;
+        height: 210px;
+        top: -20px;
+        left: -20px;
+    }
+
+    .circle-logo {
+        width: 260px;
+        height: 110px;
+        left: 80px;
+        top: 30px;
+    }
+
+    .dots-img {
+        width: 50px;
+        height: 50px;
+        left: 55px;
+        top: 65px;
+    }
+
+    .modal-right {
+        width: 100%;
+    }
+
+    .modal-right h2 {
+        font-size: 20px;
+    }
+
+    .modal-right p {
+        font-size: 14px;
+    }
+
+    .btn-group {
+        flex-direction: column;  /* stack buttons vertically */
+        gap: 10px;
+    }
+
+    .btn-light,
+    .btn-dark {
+        width: 100%;             /* full width buttons on mobile */
+        text-align: center;
+    }
+
+    .close-btn {
+        top: 12px;
+        right: 12px;
+        font-size: 16px;
+    }
+}
+
+/* ── SMALL PHONES (max 480px) ── */
+@media (max-width: 480px) {
+
+    .discount-modal {
+        margin: 10px;
+        padding: 16px;
+    }
+
+    .modal-left {
+        min-height: 160px;
+    }
+
+    .bg-shape {
+        width: 160px;
+        height: 155px;
+        top: -15px;
+        left: -15px;
+    }
+
+    .circle-logo {
+        width: 190px;
+        height: 85px;
+        left: 55px;
+        top: 20px;
+    }
+
+    .dots-img {
+        width: 40px;
+        height: 40px;
+        left: 40px;
+        top: 50px;
+    }
+
+    .modal-right h2 {
+        font-size: 18px;
+    }
+
+    .modal-right p {
+        font-size: 13px;
+    }
+
+    .report {
+        font-size: 12px;
+    }
+}

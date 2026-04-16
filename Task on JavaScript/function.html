@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="sayHello"></p>
+    <script>
+        function sayHello(name){ //function parameter
+            return "hello: " + name;
+        }
+        //function call
+        document.getElementById("sayHello").innerHTML = sayHello("Sadiya");
+    </script>
+    
+    <p id="mul"></p>
+    <script>
+        function mul(a, b){
+            return a * b;
+        }
+        document.getElementById("mul").innerHTML = mul(5, 10);
+    </script>
+
+
+<p id="demo"></p>
+
+<script>
+function fullName(firstName, lastName) {
+  return firstName + " " + lastName;
+}
+
+let name = fullName("John", "Doe");
+
+document.getElementById("demo").innerHTML = "The name is  " + name;
+</script>
+
+<!------------- arrow functions -------------->
+<p id="arrow"></p>
+<script>
+    const multiply=(a,b)=>a * b;
+    let result=multiply(4,5);
+    document.getElementById("arrow").innerHTML = "The result is " + result;
+</script>
+
+</body>
+</html>

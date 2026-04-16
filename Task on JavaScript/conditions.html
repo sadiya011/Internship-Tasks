@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo">Demo: </p>
+    <script>
+        let age=13;
+        if(age>=18){
+            document.getElementsById("demo").innerHTML="you are adult";
+        }else{
+            document.getElementById("demo").innerHTML="you are not adult";
+        }
+    </script>
+
+    <p id="demo1">Demo: </p>
+    <script>
+        let height=7;
+        let country="USA";
+        if(country=="USA" && height>=5){
+            document.getElementById("demo1").innerHTML="you are tall enough";
+        }else{
+            document.getElementById("demo1").innerHTML="you are not tall enough";
+        }
+
+    </script>
+
+<h2>time based greeting </h2>
+<p id="greet">Greeting: </p>
+<script>
+    const hours= new Date().getHours();
+    let greeting;
+
+    if(hours<12){
+        greeting="Good morning!";
+    }else if(hours<18){
+        greeting="Good afternoon!";
+    }else{
+        greeting="Good evening!";
+    }
+
+    document.getElementById("greet").innerHTML=greeting;
+</script>
+
+
+<p id="ter">Grade: </p>
+<script>
+    let a=20;
+    let text=(a<18)? "minor":"adult";
+    document.getElementById("ter").innerHTML=text;
+</script>
+
+<h2>what day is today </h2>
+<p id="day">Day: </p>
+<script>
+    let day;
+    let date=new Date().getDay();
+
+    switch(date){
+        case 0:
+        day="Sunday";
+        break;
+        case 1:
+        day="Monday";
+        break;
+        case 2:
+        day="Tuesday";
+        break;
+        case 3:
+        day="Wednesday";
+        break;
+        case 4:
+        day="Thursday";
+        break;
+        case 5:
+        day="Friday";
+        break;
+        case 6:
+        day="Saturday";
+        break;
+        default:
+        day="Unknown";
+    }
+    document.getElementById("day").innerHTML="today is :"+day;
+</script>
+</body>
+</html>

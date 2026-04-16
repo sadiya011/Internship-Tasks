@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Download Section</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="download-box1" id="box1">
+    <h2>Download the file</h2>
+    
+    <button class="download-button" id="button1" onclick="downloadFile(this)">
+        Download ⬇
+    </button>
+</div>
+
+<div class="download-box2" id="box2">
+    <h2> some text is will be displayed here </h2>
+    <button class="download-button2" id="button2">Explore More⬇</button> 
+</div>
+
+<script>
+document.getElementById("box2").style.display = "none";
+
+function downloadFile(btn) {
+
+    const fileUrl = "images/coffee.jpeg"; // ⚠️ CHECK THIS PATH
+
+    fetch(fileUrl)
+    .then(response => {
+        if (!response.ok) {
+            throw new Error("File not found");
+        }
+        return response.blob();
+    })
+    .then(blob => {
+        const url = window.URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "coffee.jpeg";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        window.URL.revokeObjectURL(url);
+    })
+    .catch(err => {
+        alert("Download failed: " + err.message);
+    });
+
+    const mainbox = document.querySelector(".download-box1");
+    btn.innerText = "Downloaded";
+    btn.disabled = true;
+    mainbox.classList.add('green');
+
+    document.getElementById("box1").style.display = "none";
+    document.getElementById("box2").style.display = "block";
+}
+</script>
+
+</body>
+</html>

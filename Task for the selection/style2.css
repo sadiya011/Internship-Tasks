@@ -1,0 +1,168 @@
+/* ================= RESET ================= */
+body {
+    margin: 0;
+    background-color: #f2f2f2;
+    overflow-x: hidden;
+}
+
+/* ================= WRAPPER ================= */
+.main-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* ================= MAIN CONTAINER ================= */
+.main-container {
+    position: relative;
+    width: 1400px;
+    height: 800px;
+    transform-origin: top center;
+}
+
+/* ================= IMAGES (UNCHANGED SIZES) ================= */
+
+.img1 {
+    position: absolute;
+    width: 241px;
+    height: 241px;
+    left: 0;
+    top: 411px;
+}
+
+.img2 {
+    position: absolute;
+    width: 107.88px;
+    height: 104px;
+    left: 140px;
+    top: 500px;
+}
+
+.img3 {
+    position: absolute;
+    width: 174.01px;
+    height: 436.89px;
+    left: 596px;
+    top: 146px;
+}
+
+.img4 {   
+    position: absolute;
+    width: 203.62px;
+    height: 166.72px;
+    left: 1162.38px;
+    top: -3.71px;
+}
+
+.img5 {
+    position: absolute;
+    width: 406px;
+    height: 332.43px;
+    left: 960px;
+    top: -3.71px;
+}
+
+.img6 {
+    position: absolute;
+    width: 695.27px;
+    height: 569.29px;
+    left: 670px;
+    top: 0;
+}
+
+/* ================= CLOSE BUTTON ================= */
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    left: 1200px;
+    background: transparent;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+/* ================= LOGO ================= */
+
+.top-left-logo {
+    position: absolute;
+    top: 41px;
+    left: 39px;
+    width: 206px;
+    height: 60px;
+    z-index: 1000;
+}
+
+/* ================= RESPONSIVE SCALING ================= */
+
+@media (max-width: 1400px) {
+    .main-container {
+        transform: scale(calc(100vw / 1400));
+    }
+}
+/* ================= RESPONSIVE - ADD AT BOTTOM ================= */
+
+/* ── TABLET (max 1024px) ── */
+@media (max-width: 1024px) {
+    .main-container {
+        width: 100%;
+        height: auto;
+        min-height: 600px;
+        transform: scale(1);
+    }
+
+    .img3, .img4, .img5, .img6 {
+        width: 50%;
+        height: auto;
+    }
+
+    .img1 { width: 180px; height: 180px; left: 0; top: 300px; }
+    .img2 { width: 80px; height: 77px; left: 100px; top: 370px; }
+    .img3 { width: 130px; height: auto; left: 400px; top: 100px; }
+    .img4 { width: 150px; height: auto; left: auto; right: 20px; top: 0; }
+    .img5 { width: 300px; height: auto; left: auto; right: 0; top: 0; }
+    .img6 { width: 500px; height: auto; left: 450px; top: 0; }
+
+    .close-btn { left: auto; right: 20px; top: 20px; }
+    .top-left-logo { width: 160px; height: auto; }
+}
+
+/* ── MOBILE (max 768px) ── */
+@media (max-width: 768px) {
+    .main-container {
+        width: 100%;
+        height: auto;
+        min-height: 500px;
+        transform: scale(1);
+        overflow: hidden;
+    }
+
+    .img1 { width: 130px; height: 130px; left: 0; top: 250px; }
+    .img2 { width: 60px; height: 58px; left: 70px; top: 300px; }
+    .img3 { width: 90px; height: auto; left: 220px; top: 80px; }
+    .img4 { width: 110px; height: auto; right: 10px; left: auto; top: 0; }
+    .img5 { width: 200px; height: auto; right: 0; left: auto; top: 0; }
+    .img6 { width: 320px; height: auto; left: 250px; top: 0; }
+
+    .close-btn { left: auto; right: 15px; top: 15px; font-size: 20px; }
+    .top-left-logo { width: 120px; height: auto; top: 20px; left: 20px; }
+}
+
+/* ── SMALL PHONES (max 480px) ── */
+@media (max-width: 480px) {
+    .main-container {
+        min-height: 420px;
+    }
+
+    .img1 { width: 100px; height: 100px; top: 220px; }
+    .img2 { width: 50px; height: 48px; left: 55px; top: 265px; }
+    .img3 { width: 70px; height: auto; left: 160px; top: 60px; }
+    .img4 { width: 80px; height: auto; right: 5px; top: 0; }
+    .img5 { width: 150px; height: auto; right: 0; top: 0; }
+    .img6 { width: 230px; height: auto; left: 160px; top: 0; }
+
+    .close-btn { font-size: 16px; right: 10px; top: 10px; }
+    .top-left-logo { width: 90px; top: 15px; left: 15px; }
+}
